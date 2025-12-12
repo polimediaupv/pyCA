@@ -26,10 +26,10 @@ jobs:
         sudo apt update -q
         sudo apt install -q -y libgnutls28-dev libcurl4-gnutls-dev
 
-    - uses: actions/checkout@v4
+    - uses: actions/checkout@v5
 
     - name: set up python ${{ matrix.python-version }}
-      uses: actions/setup-python@v5
+      uses: actions/setup-python@v6
       with:
         python-version: ${{ matrix.python-version }}
 
